@@ -5,25 +5,25 @@
       "time": "6:00 PM",
       "location": "6:00 PM\nData Drinks x MLTO: Hallowe’en Pub Night\nPRAKTIKAI\nThe Pilot",
       "url": null,
-      "scraped_at": "2026-11-28T06:00:34.028342"
+      "scraped_at": "2026-12-01T14:29:46.069504"
     },
     {
       "title": "Machine Learning Toronto - MLTO Q4 2026",
       "time": "6:00 PM",
       "location": null,
       "url": null,
-      "scraped_at": "2026-11-28T06:00:34.309547"
+      "scraped_at": "2026-12-01T14:29:46.425963"
     },
     {
       "title": "Machine Learning Toronto (MLTO) - April 2026",
       "time": "6:00 PM",
       "location": null,
       "url": null,
-      "scraped_at": "2026-11-28T06:00:34.694665"
+      "scraped_at": "2026-12-01T14:29:46.905302"
     }
   ],
   "debug_info": {
-    "scraped_at": "2026-11-28T06:00:34.769423",
+    "scraped_at": "2026-12-01T14:29:46.977720",
     "url": "https://lu.ma/mlto?period=past",
     "events_found": 3,
     "method": "selenium_automated"
